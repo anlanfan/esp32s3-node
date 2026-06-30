@@ -8,7 +8,7 @@
 
 | LCD 仪表盘 | BLE 数据推送（LightBlue） |
 |:-----------:|:------------------------:|
-| ![LCD Dashboard](docs/img/lcd_dashboard.jpg) | ![BLE Notify](docs/img/ble_notify.jpg) |
+| ![LCD Dashboard](docs/img/lcd_dashboard.png) | ![BLE Notify](docs/img/ble_notify.png) |
 
 > 截图说明：左图为四宫格仪表盘实机效果；右图为 LightBlue App 接收 IMU JSON Notify 数据。
 
